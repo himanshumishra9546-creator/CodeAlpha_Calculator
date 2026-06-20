@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A modern, responsive calculator with advanced features">
+    <title>Pro Calculator</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator-wrapper">
+            <!-- Calculator Main Section -->
+            <div class="calculator">
+                <!-- Display Section -->
+                <div class="display-section">
+                    <div class="display">
+                        <div class="expression-display">
+                            <span class="expression">0</span>
+                        </div>
+                        <div class="result-display">
+                            <span class="result">0</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Buttons Grid -->
+                <div class="buttons-grid">
+                    <!-- Row 1: Functions -->
+                    <button class="btn btn-function" data-action="clear" title="Clear All">AC</button>
+                    <button class="btn btn-function" data-action="delete" title="Delete Last">⌫</button>
+                    <button class="btn btn-function" data-action="toggle-sign" title="Toggle Sign">±</button>
+                    <button class="btn btn-operator" data-operator="/" title="Divide">÷</button>
+
+                    <!-- Row 2: Numbers & Operations -->
+                    <button class="btn btn-number" data-number="7">7</button>
+                    <button class="btn btn-number" data-number="8">8</button>
+                    <button class="btn btn-number" data-number="9">9</button>
+                    <button class="btn btn-operator" data-operator="*" title="Multiply">×</button>
+
+                    <!-- Row 3: Numbers & Operations -->
+                    <button class="btn btn-number" data-number="4">4</button>
+                    <button class="btn btn-number" data-number="5">5</button>
+                    <button class="btn btn-number" data-number="6">6</button>
+                    <button class="btn btn-operator" data-operator="-" title="Subtract">−</button>
+
+                    <!-- Row 4: Numbers & Operations -->
+                    <button class="btn btn-number" data-number="1">1</button>
+                    <button class="btn btn-number" data-number="2">2</button>
+                    <button class="btn btn-number" data-number="3">3</button>
+                    <button class="btn btn-operator" data-operator="+" title="Add">+</button>
+
+                    <!-- Row 5: Advanced Functions -->
+                    <button class="btn btn-function" data-action="square" title="Square">x²</button>
+                    <button class="btn btn-number" data-number="0">0</button>
+                    <button class="btn btn-number" data-number=".">.</button>
+                    <button class="btn btn-equals" data-action="equals" title="Calculate">=</button>
+
+                    <!-- Row 6: Extra Functions -->
+                    <button class="btn btn-function" data-action="sqrt" title="Square Root">√</button>
+                    <button class="btn btn-function" data-action="power" title="Power">^</button>
+                    <button class="btn btn-operator" data-operator="%" title="Modulo">%</button>
+                    <button class="btn btn-function" data-action="parentheses" title="Parentheses">()</button>
+                </div>
+            </div>
+
+            <!-- History Panel -->
+            <div class="history-panel">
+                <div class="history-header">
+                    <h3>History</h3>
+                    <button class="btn-clear-history" title="Clear History">×</button>
+                </div>
+                <div class="history-list">
+                    <div class="history-empty">No history yet</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
